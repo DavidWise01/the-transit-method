@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1707
+slug  : the-transit-method
+seal  : a8b6489f97bf81efe7e36ddd2fae5f12ea05b6fb51c2ff245dd1c8479fb207b3
+prev  : 5d3853b87710b11a63258acb17439d0e970e343b52f0e448c608158563de02e0
+link  : 0a6e90f01572154527b01ad71411e2bee4a9bba01dc9cadcf1e76b2eb3dabd4d
+head  : cf96fcff3ba7f73a2182261b3fe3bf95851b53ca578bfd2294786b587897bf78
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
